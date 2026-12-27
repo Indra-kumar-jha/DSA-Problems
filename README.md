@@ -39,6 +39,7 @@ My practice problems for Data Structures &amp; Algorithms
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Indra-kumar-jha/DSA-Problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/Indra-kumar-jha/DSA-Problems/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Indra-kumar-jha/DSA-Problems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Indra-kumar-jha/DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -77,4 +78,12 @@ My practice problems for Data Structures &amp; Algorithms
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Indra-kumar-jha/DSA-Problems/tree/master/0048-rotate-image) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Indra-kumar-jha/DSA-Problems/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Indra-kumar-jha/DSA-Problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
